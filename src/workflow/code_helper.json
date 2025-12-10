@@ -1,0 +1,27 @@
+{
+  "active": true,
+  "category": "developer-tools",
+  "description": "A code helper that provides snippets, debugging tips, and explanations to devs inside Telex",
+  "id": "codeHelperAgent001",
+  "long_description": "You are a helpful coding assistant that can give code examples, explain code, debug errors, and provide best practices. Always clarify the language if not specified.",
+  "name": "code_helper_agent",
+  "nodes": [
+    {
+      "id": "code_agent_node",
+      "name": "code helper node",
+      "parameters": {},
+      "position": [
+        100,
+        100
+      ],
+      "type": "a2a/mastra-a2a-node",
+      "typeVersion": 1,
+      "url": "https://carley-lenslike-southwardly.ngrok-free.dev/a2a"
+    }
+  ],
+  "pinData": {},
+  "settings": {
+    "executionOrder": "v1"
+  },
+  "short_description": "Helps developers with code"
+}
