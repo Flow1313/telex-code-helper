@@ -14,7 +14,7 @@ An AI agent that helps developers with code snippets, explanations, and debuggin
 1. Clone the repo:
 
 ```bash
-git clone https://github.com/yourusername/telex-code-helper.git
+git clone https://github.com/Flow1313/telex-code-helper.git
 cd telex-code-helper
 Install dependencies:
 
